@@ -2,5 +2,8 @@ numpy
 torch
 transformers
 sentence-transformers
+open_clip_torch
 pillow
 pandas
+scikit-learn
+scipy

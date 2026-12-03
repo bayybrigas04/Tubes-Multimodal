@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-03T09:02:00.082572+00:00",
+  "model": "SigLIP 2 Base + ProyeksiResidual",
+  "encoder_model": "ViT-B-16-SigLIP2-256",
+  "encoder_pretrained": "webli",
+  "seed_mode": "ensemble",
+  "seeds_used": [
+    42,
+    123,
+    456
+  ],
+  "checkpoint_source": "reproduced_from_train_m2_protocol",
+  "checkpoint_sha256": {
+    "42": "903f541615f53c2fe82472f9ead304a8e34116ef0aa412cd3cdb7539c278acf3",
+    "123": "f357cbac6472f1d537e66a2d0aaebef36d264f88e00c06b6397bb9952a294f43",
+    "456": "cf8c88723d04f787d6af890911efac317ce465034b11caff811eb0616ab85aac"
+  },
+  "matches_official_m2_sha256": {
+    "42": false,
+    "123": false,
+    "456": false
+  },
+  "galeri_test_csv_sha256": "a120c5acaf93d20821e9003ce4e3bdb932edbf0284cc64577cac5ba417668fac",
+  "kueri_test_csv_sha256": "85af6235fd02cd829bcb329dab77c29a00b38b4be405f1345844d16e678d6f92",
+  "submission_csv_sha256": "575de2c7b61999608a11bd2c822aaaa2af5b7b503a0eab520de04c8cf90a71e4",
+  "n_gallery": 416,
+  "n_queries": 181,
+  "top_k": 10,
+  "n_submission_rows": 1810,
+  "device": "cpu",
+  "versions": {
+    "open_clip_torch": "4.2.2",
+    "torch": "2.14.1+cpu",
+    "transformers": "5.22.2",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  },
+  "attribution": "SEA-VL Indonesian subset (KORIKA-AI/sea-vl_crowdsourcing_id, turunan SEACrowd/sea-vl_crowdsourcing), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), Cahyawijaya et al. (ACL 2025)."
+}

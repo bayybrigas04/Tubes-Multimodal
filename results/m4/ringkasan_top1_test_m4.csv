@@ -1,0 +1,182 @@
+arah,query_id,rank,hasil_id,teks,top1_score
+teks_ID->gambar,q001,1,t0018,"bubur ayam dengan cakwe, emping, dan daun bawang",0.2941
+teks_ID->gambar,q002,1,t0376,Plaza Widya Nusantara ITB sebagai tempat berfoto,0.2623
+teks_ID->gambar,q003,1,t0082,rombongan ibu-ibu berbaju lurik dan berkain jarik dalam acara Merti Dusun,0.3215
+teks_ID->gambar,q004,1,t0410,tumisan oseng-oseng jipang,0.1904
+teks_ID->gambar,q005,1,t0137,sambal cabai merah dengan bawang dan tomat,0.3628
+teks_ID->gambar,q006,1,t0063,semangkuk soto ayam berkuah kuning,0.3652
+teks_ID->gambar,q007,1,t0022,foto bersama para penari gandrang bulo dari Sulawesi Selatan,0.2996
+teks_ID->gambar,q008,1,t0079,"siomay dengan tahu, pare, kentang, telur, dan bumbu kacang",0.2569
+teks_ID->gambar,q009,1,t0187,bagian dalam alun-alun Surabaya,0.2168
+teks_ID->gambar,q010,1,t0040,kampus Universitas Sumatera Utara di Medan,0.2849
+teks_ID->gambar,q011,1,t0224,halaman depan kampus Institut Teknologi Bandung,0.3285
+teks_ID->gambar,q012,1,t0380,kemasan teh kotak UHT,0.2507
+teks_ID->gambar,q013,1,t0227,nasi campur ala warteg,0.3151
+teks_ID->gambar,q014,1,t0088,pagoda bertingkat sembilan di pulau dekat Palembang,0.3472
+teks_ID->gambar,q015,1,t0179,penari perempuan dan penari laki-laki memegang keris dalam tari ngibing,0.3164
+teks_ID->gambar,q016,1,t0206,"matahari terbenam di Candi Ratu Boko, Yogyakarta",0.3354
+teks_ID->gambar,q017,1,t0329,babi goreng renyah di piring hijau dengan irisan mentimun,0.3476
+teks_ID->gambar,q018,1,t0249,ruang makan restoran di Batam yang didesain seperti rumah adat Batak,0.2691
+teks_ID->gambar,q019,1,t0294,kering tempe khas Yogyakarta dan Surakarta,0.2243
+teks_ID->gambar,q020,1,t0207,menara bade yang menjulang dalam upacara ngaben Bali,0.316
+teks_ID->gambar,q021,1,t0304,tiga penari gambyong ayun-ayun tampak dari depan dengan kalung bunga di leher,0.3643
+teks_ID->gambar,q022,1,t0175,"seblak kering tanpa kuah berisi makaroni, kerupuk, dan telur",0.2745
+teks_ID->gambar,q023,1,t0291,pisang molen isi cokelat dan keju,0.361
+teks_ID->gambar,q024,1,t0232,kue cucur khas Betawi,0.2882
+teks_ID->gambar,q025,1,t0398,gedung peninggalan kolonial di Kota Tua Jakarta milik Jasa Raharja,0.3731
+teks_ID->gambar,q026,1,t0178,bihun goreng Jawa dengan sayuran dan bawang goreng,0.3618
+teks_ID->gambar,q027,1,t0117,nasi ayam suwir dengan lauk makaroni bumbu,0.2809
+teks_ID->gambar,q028,1,t0182,mi ayam jamur dengan sayur dan kuah,0.3327
+teks_ID->gambar,q029,1,t0316,pantai Gunung Kidul berpasir cokelat dengan batu karang,0.4208
+teks_ID->gambar,q030,1,t0372,bengkel motor pinggir jalan di Jakarta Barat,0.3532
+teks_ID->gambar,q031,1,t0083,kapurung atau papeda berbahan sagu dari Indonesia Timur,0.2705
+teks_ID->gambar,q032,1,t0327,ayam geprek dengan jamur krispi,0.3213
+teks_ID->gambar,q033,1,t0132,taman wisata Orchid Forest Cikole di Lembang,0.3086
+teks_ID->gambar,q034,1,t0054,penari Rewanda Seta pemeran Anoman berswafoto di cermin,0.3355
+teks_ID->gambar,q035,1,t0254,lima penari jaranan membawa kuda kepang,0.284
+teks_ID->gambar,q036,1,t0145,roti Roti'O produk PT Sebastian Citra Indonesia,0.2557
+teks_ID->gambar,q037,1,t0385,ronde jahe berkuah jahe dengan isian kacang,0.2883
+teks_ID->gambar,q038,1,t0015,sandal khas Minangkabau dijual di pasar tradisional,0.3801
+teks_ID->gambar,q039,1,t0240,"nasi goreng berbumbu bawang putih, kecap manis, dan cabai",0.4091
+teks_ID->gambar,q040,1,t0361,kwetiau goreng Bangka dengan tauge dan daging cincang,0.2569
+teks_ID->gambar,q041,1,t0299,bandara internasional Kualanamu di Deli Serdang,0.3613
+teks_ID->gambar,q042,1,t0021,halte Transjakarta Kebun Jeruk,0.3602
+teks_ID->gambar,q043,1,t0122,"nasi dengan telur asin, tumis brokoli, kentang mustofa, dan keripik tempe",0.3459
+teks_ID->gambar,q044,1,t0304,dua perempuan menata makanan tradisional dan sate-satean di atas lantai,0.2548
+teks_ID->gambar,q045,1,t0172,sepiring nasi dengan babi goreng dan babi panggang,0.3571
+teks_ID->gambar,q046,1,t0198,lumbung padi tradisional leuit di Kasepuhan Banten,0.2668
+teks_ID->gambar,q047,1,t0314,penari Satva berkebaya dan berkemben hijau,0.3412
+teks_ID->gambar,q048,1,t0369,teko tempat menyimpan air minum,0.2573
+teks_ID->gambar,q049,1,t0346,pasar kecil yang muncul saat ada pesta atau perayaan,0.3676
+teks_ID->gambar,q050,1,t0267,kartu iklan Ubud Writers & Readers Festival beserta sponsornya,0.3404
+teks_ID->gambar,q051,1,t0240,nasi goreng dengan telur ceplok di atasnya,0.3749
+teks_ID->gambar,q052,1,t0180,ayam geprek ditemani segelas es teh,0.2786
+teks_ID->gambar,q053,1,t0296,kerang saus Padang yang pedas manis,0.3692
+teks_ID->gambar,q054,1,t0238,pertunjukan kuda lumping khas Temanggung,0.2989
+teks_ID->gambar,q055,1,t0268,sate Padang dengan kuah kental kuning,0.3678
+teks_ID->gambar,q056,1,t0139,monumen yang dibuat dari jajanan sesaji Bali,0.2448
+teks_ID->gambar,q057,1,t0108,pusat perbelanjaan Plaza Medan Fair,0.3408
+teks_ID->gambar,q058,1,t0162,pengunjung berfoto bersama penari Gambyong Pareanom di area Candi Borobudur,0.323
+teks_ID->gambar,q059,1,t0111,sarung yang dipakai untuk salat,0.3262
+teks_ID->gambar,q060,1,t0035,"bangunan candi di kompleks Candi Mendut, Magelang",0.3712
+teks_ID->gambar,q061,1,t0246,gudeg koyor khas Yogyakarta yang disantap di Semarang,0.2686
+teks_ID->gambar,q062,1,t0242,tari Ksatria dalam lomba kesenian di Kabupaten Magelang,0.2999
+teks_ID->gambar,q063,1,t0189,"lontong mi dengan tauge, tahu, udang kecil, dan kuah gurih khas Surabaya",0.2659
+teks_ID->gambar,q064,1,t0091,"penyetan ayam, tempe, tahu, dan sambal cabai merah",0.2887
+teks_ID->gambar,q065,1,t0328,tampak depan toko Alfamart,0.4011
+teks_ID->gambar,q066,1,t0038,gado-gado dengan saus kacang dan kerupuk,0.2664
+teks_ID->gambar,q067,1,t0329,kulit babi guling yang sedang diolah,0.3262
+teks_ID->gambar,q068,1,t0048,gerbang masuk Vihara Aryamularama di Cianjur,0.3125
+teks_ID->gambar,q069,1,t0044,peserta karnaval berkostum bertema Garuda Merah,0.2774
+teks_ID->gambar,q070,1,t0232,jajanan goreng Bali bernama limpang limpung,0.3029
+teks_ID->gambar,q071,1,t0179,tari legong Bali dengan gerak tangan yang rumit,0.3095
+teks_ID->gambar,q072,1,t0068,rendang sapi bersantan dengan rempah,0.3506
+teks_ID->gambar,q073,1,t0135,kerbau saleko dalam upacara Rambu Solo Toraja,0.2703
+teks_ID->gambar,q074,1,t0272,otak-otak ikan khas Palembang dibungkus daun pandan,0.3135
+teks_ID->gambar,q075,1,t0404,Rumah Gadang Sungai Baringin di Sumatera Barat,0.3817
+teks_ID->gambar,q076,1,t0376,terowongan Jalan Asia-Afrika di Bandung,0.2322
+teks_ID->gambar,q077,1,t0180,ayam geprek dengan sambal dipisah di wadah lain,0.3206
+teks_ID->gambar,q078,1,t0339,sate lilit Bali dari daging cincang yang dililitkan pada batang serai,0.309
+teks_ID->gambar,q079,1,t0179,penari jemparing membawa busur panah dan keris berfoto setelah pentas,0.3062
+teks_ID->gambar,q080,1,t0157,ziarah ke makam pada peringatan seratus hari,0.3091
+teks_ID->gambar,q081,1,t0323,SPBU berwarna merah putih di Indonesia,0.3448
+teks_ID->gambar,q082,1,t0293,kain batik motif Pontianak,0.3671
+teks_ID->gambar,q083,1,t0107,bakmi goreng Jawa berasa manis,0.354
+teks_ID->gambar,q084,1,t0084,sawah hijau dikelilingi permukiman warga,0.2933
+teks_ID->gambar,q085,1,t0136,seblak pedas dengan aci khas Jawa Barat,0.2884
+teks_ID->gambar,q086,1,t0121,"kupat tahu Magelang dengan tahu goreng, kol, dan tauge",0.2768
+teks_ID->gambar,q087,1,t0335,baju mantenan pengantin adat Jawa Timur,0.3263
+teks_ID->gambar,q088,1,t0227,nasi hainam campur dengan aneka daging babi,0.366
+teks_ID->gambar,q089,1,t0294,kacang panggang khas Makassar,0.3493
+teks_ID->gambar,q090,1,t0136,seblak kuah pedas khas Sunda,0.2675
+teks_ID->gambar,q091,1,t0247,kostum kerbau dan sapi dalam karnaval kesenian,0.3079
+teks_ID->gambar,q092,1,t0410,sepiring tumis kangkung,0.3672
+teks_ID->gambar,q093,1,t0391,ubi goreng bertepung,0.3099
+teks_ID->gambar,q094,1,t0315,bakso mercon berukuran besar berisi bakso kecil dengan sambal,0.3043
+teks_ID->gambar,q095,1,t0330,jalan di Batam dengan papan neon Indomaret dan Alfamart di sisi kiri,0.3651
+teks_ID->gambar,q096,1,t0101,balita memakai seragam polisi,0.314
+teks_ID->gambar,q097,1,t0031,interior gereja Katolik di Yogyakarta dengan lukisan tokoh penduduk lokal,0.3593
+teks_ID->gambar,q098,1,t0161,"nasi campur dengan lauk ayam, telur, tahu, tempe, sambal, dan kerupuk",0.3003
+teks_ID->gambar,q099,1,t0280,nasi bungkus dari restoran Medan Kitchen di Los Angeles,0.2475
+teks_ID->gambar,q100,1,t0046,bumbu nasi goreng instan merek Sajiku,0.4452
+teks_ID->gambar,q101,1,t0236,bumbu masak instan Indonesia yang sering dititipkan perantau,0.3315
+teks_ID->gambar,q102,1,t0032,semur telur dengan kuah cokelat kental di dalam wajan,0.315
+teks_ID->gambar,q103,1,t0387,pertunjukan angklung masyarakat Kasepuhan Bongkok,0.2884
+teks_ID->gambar,q104,1,t0098,pembuat gulali sedang menarik adonan gula jajanan tradisional,0.2533
+teks_ID->gambar,q105,1,t0045,kuah rawon hitam khas Surabaya dari kluwek,0.3606
+teks_ID->gambar,q106,1,t0055,"Masjid Tiban di Turen, Kabupaten Malang",0.3351
+teks_ID->gambar,q107,1,t0315,bakso berbahan tepung kanji,0.3086
+teks_ID->gambar,q108,1,t0265,rusa asli Indonesia di kebun binatang,0.3105
+teks_ID->gambar,q109,1,t0317,foto bersama penari Soreng dan Wiyogo di Festival Candi Ngawen,0.2983
+teks_ID->gambar,q110,1,t0270,Jakarta International Stadium,0.2826
+teks_ID->gambar,q111,1,t0110,serundeng kelapa parut berbumbu dalam wajan,0.3379
+teks_ID->gambar,q112,1,t0191,terik telur khas Jawa Tengah,0.3014
+teks_ID->gambar,q113,1,t0365,senam dipandu instruktur di atas panggung ballroom hotel di Medan,0.2734
+teks_ID->gambar,q114,1,t0197,lukisan pemandangan Bali karya Arie Smit,0.2393
+teks_ID->gambar,q115,1,t0219,kue cubit dengan taburan cokelat,0.3559
+teks_ID->gambar,q116,1,t0182,semangkuk mi ayam bakmi lengkap dengan segelas minuman,0.3236
+teks_ID->gambar,q117,1,t0065,taman kota Alun-Alun Malang dengan air mancur dan area bermain,0.3088
+teks_ID->gambar,q118,1,t0095,papan selamat datang di perbatasan Kota Bandung,0.2873
+teks_ID->gambar,q119,1,t0072,buah manggis dan jeruk,0.401
+teks_ID->gambar,q120,1,t0366,mendoan gorengan tempe pelengkap makan,0.3219
+teks_ID->gambar,q121,1,t0063,soto Wonogiri,0.367
+teks_ID->gambar,q122,1,t0272,"bajek segitiga dari Gandang Batu, Toraja, terbuat dari ketan, santan, dan gula merah",0.2582
+teks_ID->gambar,q123,1,t0230,maket Candi Jawi peninggalan Singhasari di Pasuruan,0.2417
+teks_ID->gambar,q124,1,t0281,empat penari berperan sebagai tentara Belanda dalam sendratari,0.3157
+teks_ID->gambar,q125,1,t0060,matahari terbenam di pantai Padang-Padang,0.4043
+teks_ID->gambar,q126,1,t0285,Museum Seni Rupa dan Keramik di Kota Tua Jakarta,0.3011
+teks_ID->gambar,q127,1,t0081,kue pukis dan jalang kote,0.2998
+teks_ID->gambar,q128,1,t0383,Pura Ulun Danu Beratan di tepi Danau Beratan,0.4496
+teks_ID->gambar,q129,1,t0386,bagian luar Petak Enam di Glodok dengan lampu neon di pintu masuk,0.2727
+teks_ID->gambar,q130,1,t0255,makanan rumahan di warung tegal,0.3018
+teks_ID->gambar,q131,1,t0240,nasi goreng kampung Yogyakarta tanpa kecap,0.3778
+teks_ID->gambar,q132,1,t0001,bolu gulung Meranti oleh-oleh dari Medan,0.3329
+teks_ID->gambar,q133,1,t0063,semangkuk soto betawi dengan sepiring nasi putih,0.2999
+teks_ID->gambar,q134,1,t0247,perempuan berfoto di depan patung penari Legong Bali,0.2349
+teks_ID->gambar,q135,1,t0227,nasi bogana,0.2783
+teks_ID->gambar,q136,1,t0362,"nasi lalapan dengan sayur rebus, tempe goreng, dan sambal",0.3378
+teks_ID->gambar,q137,1,t0287,gazebo sederhana khas Jawa Tengah,0.2435
+teks_ID->gambar,q138,1,t0123,ikan gurame goreng cabai garam,0.3956
+teks_ID->gambar,q139,1,t0199,kacep peninggalan zaman kerajaan Sumenep,0.3582
+teks_ID->gambar,q140,1,t0315,bakso Bondan dengan bawang goreng dan kuah kaldu,0.3802
+teks_ID->gambar,q141,1,t0392,gelas teh susu telur minuman khas Medan,0.3215
+teks_ID->gambar,q142,1,t0274,ote-ote renyah dengan udang di atasnya,0.2284
+teks_ID->gambar,q143,1,t0187,gerbang kuil Buddha di Glodok dengan lampion merah dan ornamen Tionghoa,0.3481
+teks_ID->gambar,q144,1,t0370,cilok goreng krispi dengan saus sambal,0.3537
+teks_ID->gambar,q145,1,t0311,Desa Adat Sade suku Sasak di Lombok dengan rumah tradisional,0.2704
+teks_ID->gambar,q146,1,t0272,nasi tutug oncom khas Sunda dalam bungkus daun pisang,0.2803
+teks_ID->gambar,q147,1,t0351,penari perempuan kesenian Tayup dengan selendang melingkar di leher,0.3122
+teks_ID->gambar,q148,1,t0199,kecohan peninggalan zaman kerajaan Sumenep,0.3531
+teks_ID->gambar,q149,1,t0313,lontong sayur dengan kuah santan labu siam dan kacang panjang,0.2178
+teks_ID->gambar,q150,1,t0410,plecing kangkung Lombok dengan sambal tomat dan kacang tanah,0.286
+teks_ID->gambar,q151,1,t0057,penari wakul memakai busana serba hijau,0.3395
+teks_ID->gambar,q152,1,t0227,nasi campur Bali babi guling,0.3267
+teks_ID->gambar,q153,1,t0128,umat Hindu bersembahyang di Pura Besakih,0.3427
+teks_ID->gambar,q154,1,t0091,"nasi dengan ayam goreng kalasan, selada, dan sambal",0.3592
+teks_ID->gambar,q155,1,t0207,sesajen yang biasa dipasang masyarakat Bali,0.2068
+teks_ID->gambar,q156,1,t0157,dua makam Muslim berdampingan di permakaman tradisional Jawa Timur,0.3416
+teks_ID->gambar,q157,1,t0285,bangunan serba putih bernomor 5c di Kota Tua Jakarta,0.3349
+teks_ID->gambar,q158,1,t0245,toko oleh-oleh Yogyakarta penuh bakpia,0.275
+teks_ID->gambar,q159,1,t0175,bistik ayam dengan saus asam manis dan kentang,0.2541
+teks_ID->gambar,q160,1,t0089,tumis labu siam berbumbu bawang dan cabai,0.4075
+teks_ID->gambar,q161,1,t0225,nasi dengan sambal ijo dan sayur lodeh,0.304
+teks_ID->gambar,q162,1,t0230,candi Hindu abad ke-10 di Yogyakarta bernama Candi Ijo,0.3964
+teks_ID->gambar,q163,1,t0326,sop kikil khas Surabaya,0.3178
+teks_ID->gambar,q164,1,t0042,tiga penari Gambyong berkemben merah dengan selendang hijau dan jarik batik,0.3657
+teks_ID->gambar,q165,1,t0235,dekorasi pernikahan di kampung desa Jawa,0.3359
+teks_ID->gambar,q166,1,t0237,nasi goreng bungkus plastik yang dijual eceran,0.2565
+teks_ID->gambar,q167,1,t0091,nasi ayam penyet dengan sambal,0.371
+teks_ID->gambar,q168,1,t0035,motif batik bunga di dinding bangunan sekitar Candi Mendut,0.3144
+teks_ID->gambar,q169,1,t0017,tutup got khas Kota Surabaya,0.2851
+teks_ID->gambar,q170,1,t0362,"nasi bakar dengan tahu, tempe, ayam, sayur asem, timun, dan sambal",0.279
+teks_ID->gambar,q171,1,t0293,kemeja batik lengan panjang untuk acara adat dan resmi,0.4153
+teks_ID->gambar,q172,1,t0021,stasiun KRL Universitas Indonesia,0.347
+teks_ID->gambar,q173,1,t0114,"nasi kotak dengan ayam goreng, sambal, dan kerupuk",0.3183
+teks_ID->gambar,q174,1,t0124,penenun benang sutra di Padepokan Dayang Sumbi Bandung,0.2537
+teks_ID->gambar,q175,1,t0007,"gerbang masuk pemandian air panas di Tabanan, Bali",0.3026
+teks_ID->gambar,q176,1,t0373,keris berhias batu akik beserta sarungnya,0.3659
+teks_ID->gambar,q177,1,t0314,tiga penari Remo dengan gerakan mirip jurus pencak silat,0.2837
+teks_ID->gambar,q178,1,t0366,gorengan bakwan berisi jagung,0.3611
+teks_ID->gambar,q179,1,t0139,Monumen Juang 45 di Kota Malang,0.309
+teks_ID->gambar,q180,1,t0293,meja makan kayu beralas kain batik khas Sumatera Barat,0.2592
+teks_ID->gambar,q181,1,t0049,peta sebaran bahasa daerah di Indonesia,0.258

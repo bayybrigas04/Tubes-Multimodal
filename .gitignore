@@ -1,6 +1,9 @@
 data/images/
 data/*.csv
+bundle-test/
+bundle-mahasiswa/
 results/*/cache_val/
+results/*/cache_test/
 __pycache__/
 *.pyc
 .venv/
