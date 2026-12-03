@@ -14,7 +14,7 @@ Data berasal dari **SEA-VL Indonesian subset** (`KORIKA-AI/sea-vl_crowdsourcing_
 | **M1 — Baseline pencarian lintas modal** | Pipeline gambar–teks, Recall@1/5/10 dan mAP@K untuk empat arah pada validasi, serta 10 contoh query Indonesia termasuk kegagalan. | **Kode tersedia:** [`src/M1_Baseline.py`](src/M1_Baseline.py) dan [`notebooks/m1_baseline.ipynb`](notebooks/m1_baseline.ipynb). Output eksekusi M1 tersimpan di `Q:\Tubes_Multimodal\K03_Notebook.ipynb` **di luar repo**; notebook M1 dalam repo belum menyimpan output sel. Ringkasan angka dan contoh ada di bawah. Tidak ada alasan untuk menyunting hasil M1 hanya karena contoh gagal. |
 | **M2 — Strategi penyejajaran/fusi** | Bandingkan sedikitnya dua varian dengan baseline M1 dan laporkan ablation serta biaya komputasi. | **Hasil utama tersedia secara lokal, di luar repo**, pada `Q:\Tubes_Multimodal\m2_perbandingan.ipynb`. Repo ini menyimpan [notebook audit kebocoran M2](notebooks/m2_audit_leakage.ipynb) dan [hasil auditnya](results/m2_audit/), bukan notebook maupun tabel hasil utama M2. Ringkasan keduanya ada di bawah. |
 | **M3 — Kasus sulit dan etika** | Uji kasus sulit, analisis keterbatasan, etika, dan atribusi. | **Eksperimen validasi tersedia secara lokal:** [notebook uji](src/uji_kasus_sulit.ipynb), [hasil tiga seed dan draf analisis/etika](results/m3/). Lima kasus utama (A), lima tambahan (B), dan kontrol diuji pada seed 42, 123, dan 456. **Belum ada laporan PDF final.** Notebook saat ini memiliki ketidaksesuaian pemeriksaan seed yang perlu diperbaiki sebelum dijalankan ulang; draf di repo belum memuat bagian atribusi tersendiri. |
-| **M4 — Protokol dan test privat** | Protokol evaluasi serta satu pengajuan prediksi test privat sesuai petunjuk dosen. | **Belum ditemukan artefak M4 atau test privat.** Jangan menebak/merekonstruksi test set yang belum dibuka. |
+| **M4 — Protokol dan test privat** | Protokol evaluasi serta satu pengajuan prediksi test privat sesuai petunjuk dosen. | **Evaluasi validasi dan audit latih–validasi selesai.** [Draf hasil M4](reports/m4/hasil_m4.md) dan [artefak evaluasi](results/m4/) tersedia. Prediksi test privat belum dibuat atau diajukan. |
 
 
 ## Data dan pembagian kerja
@@ -142,5 +142,35 @@ Kontrol memakai **gambar yang sama** dengan kasus sulit pada baris ber-ID sama. 
 Pada kasus spasial **A4**, probabilitas relatif teks sesuai hanya **53,08% / 52,76% / 54,11%** untuk seed 42/123/456: pilihan benar, tetapi selisihnya kecil. Karena kasus sulit dan kontrol sama-sama lolos serta menggunakan pasangan pengecoh dengan tingkat kontras berbeda, hasil ini **tidak membuktikan** bahwa sistem secara umum lebih mudah menangani objek tunggal daripada relasi, apalagi memahami budaya. Sepuluh gambar yang sama pada tiga seed juga bukan tiga sampel independen. Analisis *dual-encoder* dan bahan pernyataan etika ada di [draf M3](results/m3/draf_hasil_analisis_etika_m3.md).
 
 **Reproduksi dan status pengumpulan:** [notebook M3](src/uji_kasus_sulit.ipynb) memerlukan bundel data dan checkpoint proyeksi M2 seed 42/123/456 di Google Drive; keduanya **tidak disertakan dalam repo**. Metadata hasil mencatat hash checkpoint untuk pemeriksaan asal, bukan menyediakan bobotnya. Versi notebook di repo belum dapat dijalankan ulang apa adanya: `SEEDS` berisi ketiga seed, tetapi fungsi `periksa_berkas_awal` hanya menerima seed 123/456. Hasil CSV yang sudah ada tetap merupakan hasil eksperimen yang tersimpan, bukan output yang dibuat ulang dari notebook dalam repo saat ini. Draf yang tersedia **belum** merupakan laporan pengumpulan: bagian atribusi perlu dipastikan masuk laporan akhir (lihat [`ATTRIBUTION.md`](ATTRIBUTION.md)), pernyataan etika harus diperiksa agar maksimal satu halaman, dan PDF serta kode uji disiapkan sesuai petunjuk M3.
+
+## M4: evaluasi validasi dan audit kebocoran
+
+Evaluasi internal memakai `val.csv`, **bukan bundle test privat dosen**. Pada tiap split, **55 kueri per arah** dinilai terhadap **275 kandidat yang sama**. Random split memilih kueri berdasarkan `image_id`; grouped split memilih kategori utuh. Tiap skema memakai seed `42`, `123`, dan `456`.
+
+Evaluasi mencakup **SigLIP 2 Base**, **NLLB-CLIP-SigLIP**, dan **SigLIP 2 + Proyeksi Residual**, tanpa pelatihan ulang. Untuk varian residual, kedua skema memakai checkpoint M2 yang sama pada seed yang sama. Tiga varian × enam split × empat arah menghasilkan **72 baris metrik** dan **3.960 baris ranking**. Metrik lengkapnya adalah Recall@1/5/10 dan mAP@10.
+
+### Hasil utama: teks Indonesia → gambar
+
+Recall@1 berikut dirata-ratakan atas tiga seed. Selisih dihitung sebelum pembulatan.
+
+| Varian | Random | Grouped | Grouped − random |
+| --- | ---: | ---: | ---: |
+| SigLIP 2 Base | 55,76% | 57,58% | +1,82 poin persentase |
+| NLLB-CLIP-SigLIP | 20,61% | 23,64% | +3,03 poin persentase |
+| SigLIP 2 + Proyeksi Residual | 58,18% | 55,76% | −2,42 poin persentase |
+
+Selisih ini menunjukkan perubahan skor ketika komposisi kueri berubah, bukan bukti kebocoran atau generalisasi ke kategori baru. Kategori tanpa kueri pada suatu split diberi `NA`, bukan nol.
+
+**Audit latih–validasi:** tidak ditemukan ID gambar yang sama atau file gambar identik berdasarkan SHA-256. Filter caption M2 membuang 20 baris latih, tetapi satu pasangan gambar sangat mirip yang ditandai audit perseptual M2 lolos filter. M2 juga memakai `val.csv` untuk memilih encoder yang diberi proyeksi. [Draf hasil M4](reports/m4/hasil_m4.md) mencatat batasan ini dan hasil cek sensitivitas tanpa mengubah galeri.
+
+### Artefak dan cara menjalankan
+
+- [Skrip pembagian kueri](src/split_val_m4.py), [manifest split](results/m4/split_val_m4.csv), dan [jumlah kueri per kategori](results/m4/ringkasan_split_val_m4.csv). Untuk membuat ulang manifest, jalankan skrip dengan Python 3.10+ dan isi `--val-csv` serta `--output-dir` sesuai lokasi berkas.
+- [Notebook pilot SigLIP 2](notebooks/evaluasi_m4_siglip2_colab.ipynb) dan [hasil pilot](results/m4/pilot_siglip2_random_s42_20261203T070355Z_f5e2877b/), hanya untuk random seed `42`.
+- [Notebook evaluasi lengkap](notebooks/evaluasi_full_m4_colab.ipynb) dan [hasil lengkap](results/m4/evaluasi_lengkap_m4_20261203T075603Z_a4731d82/), termasuk ringkasan antar-seed, selisih antarskema, hasil per kategori, ranking top-10, dan metadata.
+
+Untuk menjalankan evaluasi lengkap di Colab, arahkan `BUNDLE_ZIP`, `SPLIT_CSV`, dan `CHECKPOINT_ZIP` di sel **Konfigurasi Drive** ke bundel mahasiswa, manifest split, dan arsip checkpoint M2 yang sah. Jalankan sel dari atas; notebook menyimpan hasil baru ke `results/m4` di Google Drive. Bundel mahasiswa dan checkpoint tidak disertakan dalam repo.
+
+**Tahap tersisa:** buat prediksi menggunakan galeri dan kueri resmi dosen tanpa membagi ulang data atau menyetel model. Periksa format LMS sebelum satu kali pengajuan.
 
 

@@ -1,0 +1,30 @@
+{
+  "run_id": "evaluasi_lengkap_m4_20261203T075603Z_a4731d82",
+  "device": "cuda",
+  "open_clip_version": "4.2.2",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.23.0",
+  "val_sha256": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe",
+  "split_sha256": "8fe043be4f4b2151355cf04ba41d69f01bac2e2b8bfbf07113a6f105e2b4689b",
+  "checkpoint_sha256": {
+    "42": "dbcfd5d8366e014320ee984d22719098e608060ccd728c5af301f6fcc0ddc92d",
+    "123": "c2039d40baf82bb6701f44159f417b3a8bc41a86c2a5849e3d6c5c9a2d34c300",
+    "456": "56cee5f479b00e83fc91701163c135cbdfef0da8cfca5078d75794440eb6506c"
+  },
+  "models": {
+    "siglip2_base": [
+      "ViT-B-16-SigLIP2-256",
+      "webli"
+    ],
+    "siglip2_residual": [
+      "ViT-B-16-SigLIP2-256",
+      "webli"
+    ],
+    "nllb_clip_siglip": [
+      "nllb-clip-base-siglip",
+      "v1"
+    ]
+  },
+  "batch_size_image": 16,
+  "batch_size_text": 32
+}
