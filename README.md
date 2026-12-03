@@ -167,10 +167,7 @@ Selisih ini menunjukkan perubahan skor ketika komposisi kueri berubah, bukan buk
 
 - [Skrip pembagian kueri](src/split_val_m4.py), [manifest split](results/m4/split_val_m4.csv), dan [jumlah kueri per kategori](results/m4/ringkasan_split_val_m4.csv). Untuk membuat ulang manifest, jalankan skrip dengan Python 3.10+ dan isi `--val-csv` serta `--output-dir` sesuai lokasi berkas.
 - [Notebook pilot SigLIP 2](notebooks/evaluasi_m4_siglip2_colab.ipynb) dan [hasil pilot](results/m4/pilot_siglip2_random_s42_20261203T070355Z_f5e2877b/), hanya untuk random seed `42`.
-- [Notebook evaluasi lengkap](notebooks/evaluasi_full_m4_colab.ipynb) dan [hasil lengkap](results/m4/evaluasi_lengkap_m4_20261203T075603Z_a4731d82/), termasuk ringkasan antar-seed, selisih antarskema, hasil per kategori, ranking top-10, dan metadata.
+- [Notebook evaluasi lengkap](notebooks/evaluasi_m4_lengkap_colab.ipynb) dan [hasil lengkap](results/m4/evaluasi_lengkap_m4_20261203T075603Z_a4731d82/), termasuk ringkasan antar-seed, selisih antarskema, hasil per kategori, ranking top-10, dan metadata.
 
 Untuk menjalankan evaluasi lengkap di Colab, arahkan `BUNDLE_ZIP`, `SPLIT_CSV`, dan `CHECKPOINT_ZIP` di sel **Konfigurasi Drive** ke bundel mahasiswa, manifest split, dan arsip checkpoint M2 yang sah. Jalankan sel dari atas; notebook menyimpan hasil baru ke `results/m4` di Google Drive. Bundel mahasiswa dan checkpoint tidak disertakan dalam repo.
-
-**Tahap tersisa:** buat prediksi menggunakan galeri dan kueri resmi dosen tanpa membagi ulang data atau menyetel model. Periksa format LMS sebelum satu kali pengajuan.
-
 
