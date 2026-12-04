@@ -1,0 +1,89 @@
+========================================================================
+CATATAN PERBAIKAN: m1_baseline.ipynb
+Berdasarkan evaluasi terhadap instruksi.docx (Sel 1 - Sel 11)
+========================================================================
+
+1. KETIDAKSESUAIAN UTAMA TERHADAP INSTRUKSI M1 (PRIORITAS TINGGI)
+------------------------------------------------------------------------
+[ ] Hitung dan cache embedding untuk train.csv
+    - Masalah : Pada Sel 9, train.csv dibaca tetapi embed() hanya
+                dipanggil untuk val dan disimpan di cache_val.
+    - Perbaikan: Jalankan fungsi embed() untuk train.csv dan simpan
+                 hasilnya ke cache (misal: cache_train) agar eksperimen
+                 M2 tidak mengulang proses komputasi mahal.
+
+[ ] Hindari data leakage pada tampilan contoh query
+    - Masalah : Instruksi melarang penggunaan val.csv untuk pemilihan
+                hiperparameter dan tampilan contoh query.
+    - Perbaikan: Pastikan fungsi contoh_query() dan 10 contoh query
+                 berbahasa Indonesia (termasuk minimal 2 contoh gagal)
+                 hanya diambil dari train.csv, bukan val.csv.
+
+[ ] Samakan encoder teks untuk pengukuran language gap
+    - Masalah : Pada Sel 7, caption_id memakai clip-ViT-B-32-multilingual-v1
+                sedangkan caption_en memakai clip-ViT-B-32. Selisih skor
+                jadi tercampur dengan perbedaan kualitas antar-model.
+    - Perbaikan: Gunakan txt_model yang sama untuk menyematkan caption_id
+                 dan caption_en agar perbandingan language gap adil
+                 (kecuali jika TOR secara khusus mewajibkan 2 encoder).
+
+[ ] Hapus ketergantungan Google Colab & tingkatkan reproduksibilitas
+    - Masalah : Sel 1, 3, dan 4 memaksa google.colab.drive.mount dengan
+                path hardcoded (/content/drive/MyDrive/...), versi
+                library tidak dikunci, device CPU tidak disetel eksplisit,
+                dan torch.manual_seed(SEED) belum diatur.
+    - Perbaikan:
+      * Gunakan path relatif/konfigurasi fleksibel agar jalan di lokal.
+      * Kunci versi pustaka (misal: sentence-transformers==x.x.x).
+      * Tetapkan device="cpu" secara eksplisit untuk menjamin berjalan
+        tanpa GPU.
+      * Tambahkan torch.manual_seed(SEED) untuk reproduksibilitas.
+      * Catat spesifikasi perangkat (CPU) dan waktu jalan (runtime).
+
+[ ] Lengkapi metadata split dan seed pada tabel hasil evaluasi
+    - Masalah : DataFrame keluaran dan tabel_recall_val.csv di Sel 10
+                belum mencantumkan keterangan split dan seed.
+    - Perbaikan: Tambahkan kolom/keterangan split (val) dan seed (42)
+                 pada setiap tabel angka hasil evaluasi.
+
+
+2. CATATAN TEKNIS TAMBAHAN PADA KODE
+------------------------------------------------------------------------
+[ ] Perbaiki inkonsistensi penanganan skor kembar (tie) di contoh_query
+    - Masalah : ranks_of_truth memakai (sim > diag).sum(1) + 1,
+                sedangkan top1_benar di contoh_query memakai
+                np.argsort(-sim). Jika ada skor identik, peringkat_benar
+                bisa bernilai 1 sementara top1_benar bernilai False.
+    - Perbaikan: Samakan logika penentuan peringkat dan top-1 agar
+                 konsisten saat terjadi skor seri.
+
+[ ] Perkaya keluaran contoh_query untuk analisis kegagalan
+    - Masalah : Sel 8 baru menampilkan nama berkas gambar (top1, top2,
+                top3) tanpa visual atau caption pasangannya.
+    - Perbaikan: Tampilkan gambar hasil prediksi atau caption dari
+                 kandidat teratas untuk mendukung analisis kualitatif
+                 dan kuantitatif terhadap kasus gagal.
+
+[ ] Perbaiki manajemen file handle dan memori pada fungsi muat_gambar
+    - Masalah : Image.open(p).convert("RGB") tidak menutup file handle
+                secara eksplisit, dan memuat seluruh gambar sekaligus
+                ke dalam satu list berisiko memakan RAM besar saat
+                menjalankan embed() pada train.csv.
+    - Perbaikan: Gunakan blok `with Image.open(p) as im:` dan proses
+                 pemuatan gambar secara bertahap (batching).
+
+
+3. KOMPONEN WAJIB YANG PERLU DIPASTIKAN KELENGKAPANNYA
+------------------------------------------------------------------------
+(Belum dapat diverifikasi karena kode terpotong di Sel 11 & TOR kosong)
+
+[ ] 10 contoh query berbahasa Indonesia (minimal 2 contoh gagal yang
+    ditampilkan apa adanya) yang diambil dari train.csv.
+[ ] Perhitungan eksplisit dan pembahasan selisih kinerja query Indonesia
+    vs Inggris (language gap).
+[ ] Audit kualitas data (sebaran kategori dan wilayah, temuan duplikat,
+    serta anomali data oleh Peran 1).
+[ ] Pencatatan spesifikasi perangkat (CPU/tanpa GPU) dan waktu jalan
+    (runtime) eksekusi pipeline.
+[ ] Berkas README singkat berisi petunjuk menjalankan kode.
+[ ] Verifikasi ulang terhadap seluruh syarat tambahan di dalam berkas TOR.
