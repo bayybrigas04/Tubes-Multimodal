@@ -2,7 +2,7 @@
 
 **Kelompok 03 · IF25-40304 Pembelajaran Mesin Multimodal**
 
-**Status:** Evaluasi validasi dan audit latih–validasi selesai. Prediksi pada bundle test resmi dosen belum dibuat atau diajukan. Dokumen ini bahan penulisan, bukan laporan resmi pengumpulan.
+**Status:** Evaluasi validasi (`random` vs `grouped`), audit kebocoran latih–validasi, dan prediksi pada bundle test privat dosen (`results/m4/hasil_test_kelompok_03.csv`) telah **selesai**. Dokumen ini merupakan ringkasan protokol dan hasil M4 yang tersinkronisasi dengan artefak di `results/m4/` dan `notebooks/m4/` (PDF protokol pengumpulan mengikuti templat `protokol-m4.docx` sesuai `reports/m4/instruksi.docx`).
 
 ## Protokol evaluasi
 
@@ -10,7 +10,7 @@
 |---|---:|---|
 | `train.csv` | 2.072 | Sumber data latih M2. Filter caption menyisakan 2.052 pasangan untuk pembagian latih dan dev proyeksi. Pada M4, berkas ini hanya dipakai untuk audit, bukan untuk pelatihan ulang. |
 | `val.csv` | 275 | Seluruh pasangan menjadi galeri kandidat. Pada tiap pembagian, 55 pasangan dinilai sebagai kueri per arah; 220 pasangan sisanya tetap ada di galeri. |
-| Bundle test dosen | Belum diperiksa | Diperuntukkan bagi prediksi resmi pada galeri dan daftar kueri yang ditetapkan dosen; tidak dipakai dalam evaluasi ini. |
+| Bundle test dosen | 416 galeri, 181 kueri ID | Inferensi satu kali (`teks_ID->gambar`, Top-10 per kueri = 1.810 baris) memakai `SigLIP 2 Base + ProyeksiResidual` (ensemble 3 seed `42, 123, 456`) tanpa pelatihan ulang atau penyetelan. |
 
 Random split memilih 55 `image_id` secara acak tanpa pengulangan. Grouped split memilih kombinasi kategori utuh yang berjumlah tepat 55 pasangan. Gambar dan caption Indonesia serta Inggris dari ID yang sama mengikuti pembagian yang sama. Kedua skema memakai seed `42`, `123`, dan `456`. Setiap skema menghasilkan tiga run dengan galeri yang sama.
 
@@ -62,11 +62,20 @@ Cek sensitivitas menghitung ulang Recall@1 teks Indonesia → gambar tanpa kueri
 
 Arah selisih random–grouped tidak berubah untuk ketiga model dalam cek ini. Karena kueri yang dinilai berubah, hasilnya bukan estimasi langsung pengaruh kebocoran. Angka utama tetap berasal dari seluruh 55 kueri per split.
 
-## Artefak dan langkah tersisa
+## Prediksi test set privat (`hasil_test_kelompok_03.csv`)
 
-- Sumber angka: `ringkasan_per_skema.csv`, `metrik_per_split.csv`, `metrik_per_kategori.csv`, `delta_grouped_minus_random_pp.csv`, dan `ranking_top10.csv` dari run `evaluasi_lengkap_m4_20261203T075603Z_a4731d82`.
-- Sumber audit kemiripan: `results/m2_audit/audit_leakage_ringkasan.md`, `leakage_filter.csv`, dan `pasangan_mirip.csv` di direktori yang sama.
-- Reproduksi: jalankan `split_val_m4.py` dengan `--val-csv` dan `--output-dir` sesuai lokasi data, lalu gunakan [`evaluasi_full_m4_colab.ipynb`](../../notebooks/evaluasi_full_m4_colab.ipynb). Gunakan bundle mahasiswa dan checkpoint M2 secara terpisah sesuai konfigurasi notebook; keduanya tidak disertakan di repo.
-- Test resmi masih tertunda: setelah menerima galeri dan kueri dosen, jalankan model yang ditetapkan tanpa membagi ulang atau melakukan penyetelan. Periksa format LMS sebelum satu kali pengajuan.
+Prediksi resmi untuk bundle test privat dosen dihasilkan memakai model final M2–M3: **SigLIP 2 Base** (`ViT-B-16-SigLIP2-256`, `webli`, beku) + **`ProyeksiResidual`** teks Indonesia (ensemble rata-rata skor kosinus tiga seed `42`, `123`, `456`), tanpa pelatihan ulang, pemilihan model, atau penyetelan apa pun menggunakan data test.
 
-**Atribusi data:** SEA-VL Indonesian subset (Cahyawijaya dkk., ACL 2025), CC BY-SA 4.0. Lihat `ATTRIBUTION.md` pada bundel mahasiswa dan repo.
+- **Cakupan bundle test:** **416 gambar galeri** (`galeri-test.csv`, SHA-256 `a120c5ac...68fac`) dan **181 kueri bahasa Indonesia** (`kueri-test.csv`, arah `teks_ID->gambar`, SHA-256 `85af6235...d6f92`).
+- **Berkas pengajuan:** [`results/m4/hasil_test_kelompok_03.csv`](../../results/m4/hasil_test_kelompok_03.csv) memuat **1.810 baris** (181 kueri × Top-10 peringkat terurut deterministik, kolom `arah,query_id,rank,hasil_id`, tanpa duplikat `hasil_id` per kueri, SHA-256 `575de2c7...90a71e4`). Ringkasan Top-1 untuk verifikasi kewajaran format tersedia di [`results/m4/ringkasan_top1_test_m4.csv`](../../results/m4/ringkasan_top1_test_m4.csv).
+- **Catatan transparansi checkpoint (`metadata_test_m4.json`):** Inferensi test dijalankan di CPU lokal dengan mereproduksi bobot `ProyeksiResidual` (seed `42`, `123`, `456`) secara deterministik dari `train.csv` bersih sesuai protokol M2 (`checkpoint_source: "reproduced_from_train_m2_protocol"`), karena arsip `.pt` biner dari Google Drive tidak disimpan di repositori git. Karena direproduksi ulang di lingkungan CPU lokal (`torch 2.14.1+cpu`), SHA-256 berkas `.pt` berbeda dari hash `.pt` Google Drive pada M3/evaluasi validasi M4 (`matches_official_m2_sha256: false` pada ketiga seed). Notebook [`m4_prediksi_test.ipynb`](../../notebooks/m4/m4_prediksi_test.ipynb) mendukung kedua jalur: memuat arsip `.pt` resmi dari Google Drive (dengan verifikasi SHA-256) maupun reproduksi deterministik di CPU.
+
+## Artefak dan reproduksi
+
+- **Sumber angka validasi:** `ringkasan_per_skema.csv`, `metrik_per_split.csv`, `metrik_per_kategori.csv`, `delta_grouped_minus_random_pp.csv`, dan `ranking_top10.csv` di [`results/m4/evaluasi_lengkap_m4_20261203T075603Z_a4731d82/`](../../results/m4/evaluasi_lengkap_m4_20261203T075603Z_a4731d82/), serta pilot seed `42` di [`results/m4/pilot_siglip2_random_s42_20261203T070355Z_f5e2877b/`](../../results/m4/pilot_siglip2_random_s42_20261203T070355Z_f5e2877b/).
+- **Manifest split validasi:** [`results/m4/split_val_m4.csv`](../../results/m4/split_val_m4.csv) dan [`results/m4/ringkasan_split_val_m4.csv`](../../results/m4/ringkasan_split_val_m4.csv).
+- **Sumber audit kemiripan:** [`results/m2/audit_leakage_ringkasan.md`](../../results/m2/audit_leakage_ringkasan.md), [`results/m2/leakage_filter.csv`](../../results/m2/leakage_filter.csv), dan [`results/m2/pasangan_mirip.csv`](../../results/m2/pasangan_mirip.csv).
+- **Notebook reproduksi:** [`m4_evaluasi_siglip2.ipynb`](../../notebooks/m4/m4_evaluasi_siglip2.ipynb) (pilot random seed `42`), [`m4_evaluasi_full.ipynb`](../../notebooks/m4/m4_evaluasi_full.ipynb) (evaluasi lengkap 3 varian × 6 split × 4 arah, termasuk generator manifest split deterministik), dan [`m4_prediksi_test.ipynb`](../../notebooks/m4/m4_prediksi_test.ipynb) (inferensi test set privat). Bundel dataset dan checkpoint `.pt` tidak disertakan dalam git; seluruh notebook mendukung eksekusi di Google Colab maupun CPU lokal.
+- **Pengajuan test resmi:** [`results/m4/hasil_test_kelompok_03.csv`](../../results/m4/hasil_test_kelompok_03.csv) dan [`results/m4/metadata_test_m4.json`](../../results/m4/metadata_test_m4.json).
+
+**Atribusi data:** SEA-VL Indonesian subset (`KORIKA-AI/sea-vl_crowdsourcing_id`, diturunkan dari `SEACrowd/sea-vl_crowdsourcing`, Cahyawijaya dkk., ACL 2025), lisensi **CC BY-SA 4.0** (<https://creativecommons.org/licenses/by-sa/4.0/>). Model `NLLB-CLIP-SigLIP` berlisensi **CC-BY-NC-4.0**. Lihat [`ATTRIBUTION.md`](../../ATTRIBUTION.md).

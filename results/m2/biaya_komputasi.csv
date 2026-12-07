@@ -1,0 +1,6 @@
+Varian,Waktu encode val (s),Waktu training (s),Parameter dilatih,Kompleksitas
+Baseline M1,235.3,—,0,Rendah
+SigLIP 2 Base,415.8,—,0,Rendah
+NLLB-CLIP-SigLIP,933.1,—,0,Rendah
+Baseline + Proyeksi,235.3,2.8,"262,656",Sedang
+SigLIP 2 Base + Proyeksi,415.8,3.2,"590,592",Sedang

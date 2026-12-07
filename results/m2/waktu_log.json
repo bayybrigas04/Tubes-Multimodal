@@ -1,0 +1,11 @@
+{
+  "baseline_val": 235.3,
+  "siglip2_load": 26.6,
+  "siglip2_val": 415.8,
+  "nllb_load": 130.6,
+  "nllb_val": 933.1,
+  "baseline_train": 527.2,
+  "proj_baseline_avg": 2.8,
+  "best_train": 2375.9,
+  "proj_best_avg": 3.2
+}

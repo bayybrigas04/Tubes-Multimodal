@@ -1,0 +1,21 @@
+Perbandingan,Metrik,Δ mean,CI 2.5%,CI 97.5%,CI tak mencakup 0?
+SigLIP 2 vs baseline (a),R@1 ID→G,+0.3018,+0.2364,+0.3673,Ya
+SigLIP 2 vs baseline (a),R@1 G→ID,+0.3382,+0.2727,+0.4036,Ya
+SigLIP 2 vs baseline (a),Gap T→G,-0.0945,-0.1673,-0.0218,Ya
+SigLIP 2 vs baseline (a),Gap G→T,-0.2182,-0.3018,-0.1345,Ya
+NLLB-CLIP vs baseline (a),R@1 ID→G,+0.0000,-0.0545,+0.0545,Tidak
+NLLB-CLIP vs baseline (a),R@1 G→ID,+0.0073,-0.0545,+0.0655,Tidak
+NLLB-CLIP vs baseline (a),Gap T→G,-0.1018,-0.1709,-0.0364,Ya
+NLLB-CLIP vs baseline (a),Gap G→T,-0.1600,-0.2400,-0.0836,Ya
+Baseline+Proj vs baseline (c),R@1 ID→G,+0.0691,+0.0145,+0.1236,Ya
+Baseline+Proj vs baseline (c),R@1 G→ID,+0.0873,+0.0327,+0.1418,Ya
+Baseline+Proj vs baseline (c),Gap T→G,-0.0691,-0.1236,-0.0145,Ya
+Baseline+Proj vs baseline (c),Gap G→T,-0.0873,-0.1418,-0.0327,Ya
+SigLIP 2 Base+Proj vs baseline (a+c),R@1 ID→G,+0.3709,+0.3055,+0.4364,Ya
+SigLIP 2 Base+Proj vs baseline (a+c),R@1 G→ID,+0.3564,+0.2873,+0.4255,Ya
+SigLIP 2 Base+Proj vs baseline (a+c),Gap T→G,-0.1636,-0.2509,-0.0764,Ya
+SigLIP 2 Base+Proj vs baseline (a+c),Gap G→T,-0.2364,-0.3236,-0.1491,Ya
+SigLIP 2 Base+Proj vs SigLIP 2 Base saja (efek murni c),R@1 ID→G,+0.0691,+0.0036,+0.1382,Ya
+SigLIP 2 Base+Proj vs SigLIP 2 Base saja (efek murni c),R@1 G→ID,+0.0182,-0.0400,+0.0727,Tidak
+SigLIP 2 Base+Proj vs SigLIP 2 Base saja (efek murni c),Gap T→G,-0.0691,-0.1382,-0.0036,Ya
+SigLIP 2 Base+Proj vs SigLIP 2 Base saja (efek murni c),Gap G→T,-0.0182,-0.0727,+0.0400,Tidak

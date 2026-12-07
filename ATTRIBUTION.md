@@ -26,4 +26,13 @@ This dataset is a filtered and re-packaged derivative of:
 - converted all images to RGB and capped the long side
 - added a coarse keyword-based `category` column and a `split` column
 
-Number of retained samples: **2763**
+Number of retained samples: **2763** (student bundle: 2,072 train + 275 val = 2,347; private test gallery: 416)
+
+## Pretrained Models & Licences Used
+
+All pretrained encoders are kept strictly frozen (`requires_grad_(False)`):
+
+- **CLIP ViT-B/32** (`sentence-transformers/clip-ViT-B-32`, OpenAI CLIP): MIT Licence.
+- **Multilingual CLIP ViT-B/32** (`sentence-transformers/clip-ViT-B-32-multilingual-v1`): Apache-2.0 Licence.
+- **SigLIP 2 Base** (`ViT-B-16-SigLIP2-256`, `webli` via OpenCLIP): Apache-2.0 Licence.
+- **NLLB-CLIP-SigLIP** (`nllb-clip-base-siglip`, `v1` by visheratin via OpenCLIP): Creative Commons Attribution-NonCommercial 4.0 International (**CC-BY-NC-4.0**) — used strictly for non-commercial academic evaluation in M2 and M4.

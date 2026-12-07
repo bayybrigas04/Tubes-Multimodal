@@ -1,4 +1,22 @@
 ========================================================================
+STATUS AUDIT SINKRONISASI (M0 - M4)
+------------------------------------------------------------------------
+- Arsitektur dua encoder (clip-ViT-B-32 untuk gambar & EN,
+  clip-ViT-B-32-multilingual-v1 untuk ID) serta 10 contoh query dari
+  val.csv SENGAJA dipertahankan karena mengikuti cuplikan kode acuan
+  pada Proyek_Akhir_TOR.pdf (Bagian 7.2, hal. 8) dan menjadi titik
+  acuan terkunci Baseline M1 (B0) pada laporan-m1.pdf, M2, dan M3.
+- Perbaikan teknis yang telah disinkronkan di notebooks/m1/m1_baseline.ipynb:
+  [x] Kompatibilitas Google Colab & eksekusi lokal berbasis CPU (tanpa
+      memaksa drive.mount di luar Colab), penetapan torch.manual_seed(42).
+  [x] Manajemen file handle gambar menggunakan `with Image.open(p) as im:`.
+  [x] Penanganan tie-breaking deterministik pada contoh_query().
+  [x] Atribusi CC BY-SA 4.0 lengkap pada header notebook.
+  [!] Embedding train.csv baseline dihitung dan di-cache pada M2
+      (notebooks/m2/m2_perbandingan.ipynb) untuk pelatihan ProyeksiResidual.
+========================================================================
+
+========================================================================
 CATATAN PERBAIKAN: m1_baseline.ipynb
 Berdasarkan evaluasi terhadap instruksi.docx (Sel 1 - Sel 11)
 ========================================================================

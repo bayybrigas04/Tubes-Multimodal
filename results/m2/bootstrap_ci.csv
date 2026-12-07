@@ -1,0 +1,5 @@
+Varian,ΔR@1 mean,CI 2.5%,CI 97.5%,Signifikan?
+SigLIP 2 Base,+0.3018,+0.2364,+0.3673,Ya
+NLLB-CLIP-SigLIP,+0.0000,-0.0545,+0.0545,Tidak
+Baseline + Proyeksi (seed 42),+0.0691,+0.0145,+0.1236,Ya
+SigLIP 2 Base + Proj (seed 42),+0.3709,+0.3055,+0.4364,Ya

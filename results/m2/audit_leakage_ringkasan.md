@@ -25,9 +25,11 @@ Aturan: pasangan **pasti** bila caption persis sama, atau gambar sangat mirip, a
 - Baris dengan karakter tab pada caption (dibersihkan): 2.
 - Dev split: 5 fold, 2018 grup di train (terbesar 6).
 
-## File
+## File di `results/m2/`
 
-`leakage_filter.csv`, `caption_group.csv`, `dev_split.csv`, `pasangan_mirip.csv`.
+- **Audit tahap 1:** `leakage_filter.csv`, `caption_group.csv`, `dev_split.csv`, `pasangan_mirip.csv`, `audit_leakage_ringkasan.md`.
+- **Audit tahap 2 (`notebooks/m2/m2_audit_leakage.ipynb`):** `audit_sensitivitas_encoder.csv`, `audit_ablation_filter.csv`, `audit_efek_filter.csv`, `audit_uji_seed.csv`.
+- **Perbandingan utama (`notebooks/m2/m2_perbandingan.ipynb`):** `tabel_perbandingan.csv`, `ablation.csv`, `bootstrap_ci.csv`, `bootstrap_ci_lengkap.csv`, `biaya_komputasi.csv`, `waktu_log.json`.
 
 ## Cara dipakai peran 3
 

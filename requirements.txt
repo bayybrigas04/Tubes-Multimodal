@@ -3,7 +3,10 @@ torch
 transformers
 sentence-transformers
 open_clip_torch
+sentencepiece
+protobuf
 pillow
 pandas
 scikit-learn
 scipy
+matplotlib

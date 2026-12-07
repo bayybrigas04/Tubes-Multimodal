@@ -1,0 +1,6 @@
+Konfigurasi,Encoder,Proyeksi,R@1 gambar->teks-ID,Δ gambar->teks-ID,R@1 gambar->teks-EN,Δ gambar->teks-EN,R@1 teks-ID->gambar,Δ teks-ID->gambar,R@1 teks-EN->gambar,Δ teks-EN->gambar
+Baseline M1,CLIP-multi-v1,Tidak,0.2145,—,0.4473,—,0.1964,—,0.3818,—
+SigLIP 2 saja (a),SigLIP 2,Tidak,0.5527,+0.3382,0.5673,+0.1200,0.4982,+0.3018,0.5891,+0.2073
+NLLB-CLIP saja (a),NLLB-CLIP,Tidak,0.2218,+0.0073,0.2945,-0.1527,0.1964,+0.0000,0.2800,-0.1018
+Baseline + Proj (c),CLIP-multi-v1,Ya,0.3176,+0.1030,0.4473,+0.0000,0.2848,+0.0885,0.3818,+0.0000
+SigLIP 2 Base + Proj (a+c),SigLIP 2 Base,Ya,0.5733,+0.3588,0.5673,+0.1200,0.5685,+0.3721,0.5891,+0.2073
